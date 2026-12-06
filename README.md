@@ -115,4 +115,4 @@ Tests exercise real subprocess success/failure, timeouts, redaction, output cont
 
 [Star Deployloom on GitHub](https://github.com/Clickdzpro1/deployloom) if local deployment rehearsals help your workflow. Bug reports with a small reproducible project are especially useful.
 
-By **[Clickdz.ai](https://clickdz.ai)**. Created by **Fateh Sayad**, founder of [MAX](https://maxforce.dev).
+By **[Clickdz.ai](https://clickdz.ai)**.
