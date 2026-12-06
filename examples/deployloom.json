@@ -1,0 +1,8 @@
+{
+  "provider": "generic",
+  "outputDir": "dist",
+  "steps": [
+    {"name": "build", "command": ["node", "build.mjs"], "timeoutSeconds": 30},
+    {"name": "test", "command": ["node", "verify.mjs"], "timeoutSeconds": 10}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "deployloom",
+  "version": "0.1.0",
+  "description": "Local deployment rehearsals with actionable build diagnostics and an honest cloud parity ledger. By Clickdz.ai.",
+  "type": "module",
+  "bin": {"deployloom": "bin/deployloom.mjs"},
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test", "check": "node --check src/core.mjs && node --check bin/deployloom.mjs"},
+  "license": "MIT",
+  "author": "Fateh Sayad",
+  "homepage": "https://clickdz.ai",
+  "repository": {"type": "git", "url": "https://github.com/Clickdzpro1/deployloom.git"},
+  "keywords": ["deployment", "vercel", "github-actions", "ci", "preflight", "build-testing", "developer-tools"],
+  "files": ["bin", "src", "skill", "README.md", "LICENSE"]
+}
